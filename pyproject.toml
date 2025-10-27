@@ -1,0 +1,7 @@
+[tool.poetry]
+name = "AOC2021"
+version = "0.1.0"
+description = "Advent of Code 2021 solutions"
+
+[tool.poetry.dependencies]
+python = "3.14.0"
