@@ -1,7 +1,9 @@
-[tool.poetry]
-name = "AOC2021"
+[project]
+name = "aoc2021"
 version = "0.1.0"
 description = "Advent of Code 2021 solutions"
+requires-python = ">=3.14"
+dependencies = []
 
-[tool.poetry.dependencies]
-python = "3.14.0"
+[tool.uv]
+package = false
